@@ -11,40 +11,54 @@
         h2 { color: #202124; margin-top: 25px; border-left: 4px solid #1a73e8; padding-left: 10px; }
         p, li { color: #5f6368; }
         .contact-info { background: #e8f0fe; padding: 15px; border-radius: 4px; border-left: 4px solid #1a73e8; }
+        a { color: #1a73e8; text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
     </style>
 </head>
 <body>
     <div class="container">
         <h1>Privacy Policy</h1>
-        <p><strong>Last Updated: April 25, 2026</strong></p>
+        <p><strong>Last Updated: August 2026</strong></p>
         <p>This Privacy Policy describes how <strong>MotionFit AI</strong> (developed by G Interactive Studio) collects, uses, and shares your personal information when you use our mobile application.</p>
 
         <h2>1. Information We Collect</h2>
-        <p>To provide personalized workout plans, the app processes the following data provided by you:</p>
+        <p>To provide you with a fully functional and personalized experience, we collect the following types of information:</p>
         <ul>
-            <li><strong>Physical Metrics:</strong> Height, Weight, and Age.</li>
-            <li><strong>Fitness Goals:</strong> Whether you want to lose weight, gain muscle, or stay fit.</li>
-            <li><strong>Experience Level:</strong> Beginner, Intermediate, or Advanced status.</li>
+            <li><strong>Account Data (OAuth):</strong> When you log in securely via Google, we collect basic profile information and a unique user ID to manage your account and game progress.</li>
+            <li><strong>Physical Metrics & Fitness Data:</strong> Height, Weight, Age, fitness goals, and experience level are used to generate personalized AI workout plans.</li>
+            <li><strong>Physical Activity & Step Data:</strong> With your explicit permission, we track your background step count to calculate Trophies and update the Global Leaderboard.</li>
+            <li><strong>Device & Usage Data:</strong> We collect device identifiers (Device IDs) and crash logs to ensure app stability and for advertising purposes.</li>
         </ul>
-        <p>This data is processed locally on your device and is only used to generate AI prompts. We do not store your personal identity on our servers.</p>
 
-        <h2>2. AI Processing (Google Gemini)</h2>
-        <p>MotionFit AI utilizes the <strong>Google Gemini API</strong> to generate fitness plans. The physical data you provide is sent to the API in an anonymized format to create the workout logic. Please note that AI-generated content is for informational purposes and does not constitute medical advice.</p>
+        <h2>2. Live Messaging and PK Duels</h2>
+        <p>MotionFit AI features a real-time Battle Arena (PK Duels) and Live Messaging functionality. We handle this data with strict privacy measures:</p>
+        <ul>
+            <li><strong>Ephemeral Messages:</strong> Messages sent during a duel are processed through our secure real-time database. They are strictly temporary and are <strong>permanently deleted automatically 3 hours after the duel ends</strong>.</li>
+            <li><strong>Privacy of Chats:</strong> Your messages are only visible to you and your opponent. We do not share chat logs with any third parties or advertising networks.</li>
+        </ul>
 
-        <h2>3. Advertisements and Analytics</h2>
-        <p>We use <strong>Google AdMob</strong> to display rewarded advertisements. AdMob may collect and use device identifiers to personalize ads and analyze ad performance. By using this app, you consent to the data collection policies of Google AdMob.</p>
+        <h2>3. AI Processing (Google Gemini)</h2>
+        <p>MotionFit AI utilizes the <strong>Google Gemini API</strong> to generate fitness plans and support features like the AI Calorie Lens. The physical data you provide is sent to the API in an anonymized format. Please note that AI-generated content is for informational purposes and does not constitute medical advice.</p>
 
-        <h2>4. Data Security</h2>
-        <p>We value your trust in providing us your information, thus we are striving to use commercially acceptable means of protecting it. The app uses <em>SharedPreferences</em> to track your daily ad usage limits locally.</p>
+        <h2>4. Advertisements and Analytics</h2>
+        <p>We use <strong>Google AdMob</strong> for rewarded advertisements and <strong>Firebase Analytics/Crashlytics</strong> for performance monitoring. These third-party services collect and use device identifiers to personalize ads and analyze app performance. By using this app, you consent to their data collection policies.</p>
 
-        <h2>5. Children’s Privacy</h2>
+        <h2>5. Anti-Cheat System and Device Permissions</h2>
+        <p>To ensure fair play, MotionFit AI employs a Zero Tolerance Anti-Cheat system. We monitor for emulator usage, time manipulation, and sensor tampering. The app requires permissions such as Background Activity, Notifications, and Unrestricted Battery usage strictly to maintain live synchronization during 3-hour duels and to notify you of incoming requests.</p>
+
+        <h2>6. Data Deletion and Security</h2>
+        <p>We value your trust and use commercially acceptable means (including secure OAuth and encrypted database transfers) to protect your data. You have the right to request the complete deletion of your account and all associated data at any time.</p>
+        <p>To request data deletion, please visit our <a href="https://serhatgunesyt.github.io/motionfit-ai-privacy" target="_blank">Data Deletion Request Page</a>.</p>
+
+        <h2>7. Children’s Privacy</h2>
         <p>These Services do not address anyone under the age of 13. We do not knowingly collect personally identifiable information from children under 13.</p>
 
-        <h2>6. Contact Us</h2>
+        <h2>8. Contact Us</h2>
         <div class="contact-info">
             <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us:</p>
-            <p><strong>Email:</strong> ginteractivestudio@gmail.com</p>
+            <p><strong>Developer:</strong> Serhat Güneş</p>
             <p><strong>Studio:</strong> G Interactive Studio</p>
+            <p><strong>Email:</strong> ginteractivestudio@gmail.com</p>
         </div>
     </div>
 </body>
